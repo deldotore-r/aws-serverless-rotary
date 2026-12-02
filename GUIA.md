@@ -45,6 +45,16 @@ O clube tem **três coisas** a funcionar na internet. Todas dependem de uma quar
 2. 📬 **O email do clube só é lido entrando no Zoho Mail.** Não é reencaminhado para lado nenhum (o plano gratuito não o permite). Se ninguém entrar, ninguém lê.
 3. 🗓️ **Uma vez por mês**, fazer a verificação da [secção 4](#4-rotinas-o-que-fazer-e-quando) (5 minutos).
 
+### ℹ️ Informação do clube (a manter atualizada no site)
+
+| | |
+|---|---|
+| **Reuniões** | Segundas-feiras, às 21h30 |
+| **Local** | Hotel Versatile — Av. Monsenhor Mendes do Carmo, 6300-586 Guarda |
+| **Email** | contacto@rotaryclubguarda.org |
+
+> Sempre que esta informação mudar, atualizar também o site (rodapé de todas as páginas e página de Contactos) — ver [5.3](#53-alterar-e-publicar-o-site-gestor).
+
 ---
 
 ## 2. As peças e onde vivem
