@@ -3,9 +3,9 @@
 This guide serves as a technical reference to ensure the integrity of the infrastructure and the success of new deployments in the AWS ecosystem of Rotary Club da Guarda.
 
 ## 1. Environment Prerequisites
-- [ ] **AWS CLI**: Ensure the `rotary` profile is configured (`aws configure --profile rotary`).
+- [ ] **AWS CLI**: Ensure the `reinaldo2` profile is configured (`aws configure --profile reinaldo2`).
 - [ ] **Terraform**: Minimum version **1.10.x** installed (mandatory for *Native S3 Locking*).
-- [ ] **Identity**: Validate credentials before starting: `aws sts get-caller-identity --profile rotary`.
+- [ ] **Identity**: Validate credentials before starting: `aws sts get-caller-identity --profile reinaldo2`.
 
 ## 2. Infrastructure (Terraform)
 - [ ] **Remote State**: Verify in `backend.tf` that the bucket has `encrypt = true` and `use_lockfile = true`.
